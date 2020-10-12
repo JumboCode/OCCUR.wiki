@@ -1,1 +1,5 @@
-Welcome to the OCCUR wiki!
+Welcome to the OCCUR wiki! These pages include helpful information about our project in a central, easily-accessible place that anyone can add to and edit! Here’s some of what we have so far:
+
+### Setup guides
+These will help you make sure you have everything you need to get started!
+- [Front-end setup guide](https://github.com/JumboCode/OCCUR/wiki/Front-end-setup-guide)
