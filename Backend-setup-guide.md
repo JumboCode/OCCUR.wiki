@@ -16,9 +16,11 @@ A virtual environment helps keep dependencies that are required by different pro
 * `deactivate` 
 
 ## Install Dependencies
+* Ensure that you've activated your virtual environment
 * run `pip3 install -r requirements.txt` after activating your virtual environment
 
 ## Run Backend
 * `python3 manage.py runserver`
+* you'll probably be asked to migrate changes. If so, run `python3 manage.py migrate.py`
 
 
