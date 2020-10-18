@@ -10,7 +10,8 @@ A virtual environment helps keep dependencies that are required by different pro
 * `python3 -m venv backendEnv` 
 
 **Activate your Virtual Environment:**  
-* `source backendEnv/bin/activate` Now whenever you are working on backend code, just activate your backendEnv with this command.
+* `source backendEnv/bin/activate`  
+* Now whenever you are working on backend code, just activate your backendEnv with this command.
 
 **Deactivate your virtual environment:**  
 * `deactivate` 
