@@ -22,6 +22,6 @@ A virtual environment helps keep dependencies that are required by different pro
 
 ## Run Backend
 * `python3 manage.py runserver`
-* you'll probably be asked to migrate changes. If so, run `python3 manage.py migrate.py` and afterward try running the backend again with the above command
+* you'll probably be asked to migrate changes. If so, run `python3 manage.py migrate` and afterward try running the backend again with the above command
 
 
