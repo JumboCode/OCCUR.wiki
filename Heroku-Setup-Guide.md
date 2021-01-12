@@ -12,5 +12,5 @@ This guide should set up Heroku. But first, what is Heroku. Heroku is a cloud pl
 
 6. Lastly, you need to make a remote to our Heroku account: `heroku git:remote -a occur-backend`
 
-7. **Sanity Check:** to ensure that you are set up correctly run `heroku logs`. If you receive an error message, then you are not set up correctly. If you receive a long stream of heroku messages (these are logs, we will explain what they actually are for later) then you are all set up.
+7. **Sanity Check:** to ensure that you are set up correctly run `heroku logs`. If you receive an error message, then you are not set up correctly. If you receive a long stream of heroku messages (these are logs, we will explain what they actually are for later), you are all set up.
 
