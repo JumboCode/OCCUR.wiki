@@ -4,3 +4,4 @@ Welcome to the OCCUR wiki! These pages include helpful information about our pro
 These will help you make sure you have everything you need to get started!
 - [Front-end setup guide](https://github.com/JumboCode/OCCUR/wiki/Front-end-setup-guide)
 - [Backend setup guide](https://github.com/JumboCode/OCCUR/wiki/Backend-setup-guide)
+- [Database setup guide](https://github.com/JumboCode/OCCUR/wiki/Database-setup-guide)
