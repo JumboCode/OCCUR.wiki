@@ -1,9 +1,9 @@
 The front-end includes lots of utilities to check the user's “authenticated” status. An authenticated user is an admin user who is signed in.
 # Reading authentication status
-Use the `useAuth` hook to access information about the user's authentication status from inside a React component. Consider the following example:
+**Inside any component**, use the `useAuth` hook to access information about the user's authentication status. Consider the following example:
 ```jsx
   const auth = useAuth();
-  console.log(useAuth());
+  console.log(auth);
 ```
 This will log to the console an object of the following structure:
 ```js
