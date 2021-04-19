@@ -34,6 +34,7 @@ The `useApi` hook is available in `src/auth.js`. `useApi` returns a set of API m
 this will send an *authenticated* request to the back-end, including a token that proves the user is signed in as an admin. Note that this will fail if the user is not authenticated, because the backend will reject the request. So, take care that a component only calls methods like `api.post` for authenticated users.
 
 # Protecting pages
+The following is an example of a page that is “protected” to be visible only to admin users:
 ```jsx
 import React from 'react';
 import PropTypes from 'prop-types';
