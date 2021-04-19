@@ -6,3 +6,4 @@ These will help you make sure you have everything you need to get started!
 - [Backend setup guide](https://github.com/JumboCode/OCCUR/wiki/Backend-setup-guide)
 - [Database setup guide](https://github.com/JumboCode/OCCUR/wiki/Database-setup-guide)
 - [Heroku setup guide](https://github.com/JumboCode/OCCUR/wiki/Heroku-Setup-Guide)
+- [Auth on front-end](https://github.com/JumboCode/OCCUR/wiki/Authentication-on-the-front-end)
